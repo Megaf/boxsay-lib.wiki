@@ -11,6 +11,8 @@ There are currently 6 different styles available.
 
 ## Examples
 ### 1. No style set
+![image](https://user-images.githubusercontent.com/6201512/161446786-e208937d-c6f9-429b-975c-0439494a4821.png)
+
 ```
 $ message="This is BoxTextLib.sh" ./BoxTextLib.sh 
 
