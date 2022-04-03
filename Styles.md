@@ -25,7 +25,11 @@ $ style=boxdoubleline message="This is BoxTextLib.sh" ./BoxTextLib.sh
 ║  This is BoxTextLib.sh  ║
 ╚═════════════════════════╝
 ```
+![image](https://user-images.githubusercontent.com/6201512/161445743-2a4338ee-eb39-4224-945e-c27e27242d2a.png)
+
 ### 3. `boxverticalsinglehorizontaldouble`
+![image](https://user-images.githubusercontent.com/6201512/161445773-b7cd14a6-7b2c-4db4-b13e-5223e5b5d029.png)
+
 ```
 $ style="boxverticalsinglehorizontaldouble" message="This is BoxTextLib.sh" ./BoxTextLib.sh 
 ╒═════════════════════════╕
@@ -34,6 +38,8 @@ $ style="boxverticalsinglehorizontaldouble" message="This is BoxTextLib.sh" ./Bo
 ```
 
 ### 4. `boxverticaldoublehorizontalsingle`
+![image](https://user-images.githubusercontent.com/6201512/161445795-69fabb08-79c6-45ba-a655-8bbadeef4671.png)
+
 ```
 $ style="boxverticaldoublehorizontalsingle" message="This is BoxTextLib.sh" ./BoxTextLib.sh 
 ╓─────────────────────────╖
@@ -42,6 +48,8 @@ $ style="boxverticaldoublehorizontalsingle" message="This is BoxTextLib.sh" ./Bo
 ```
 
 ### 5. `boxsingleline`
+![image](https://user-images.githubusercontent.com/6201512/161445808-07ee95a2-ba68-465a-b452-38ce97df421c.png)
+
 ```
 $ style="boxsingleline" message="This is BoxTextLib.sh" ./BoxTextLib.sh 
 ┌─────────────────────────┐
@@ -50,6 +58,8 @@ $ style="boxsingleline" message="This is BoxTextLib.sh" ./BoxTextLib.sh
 ```
 
 ### 5. `boxsolid`
+![image](https://user-images.githubusercontent.com/6201512/161445821-94f53710-88d6-4c30-baf8-d602dc3e95dc.png)
+
 ```
 $ style="boxsolid" message="This is BoxTextLib.sh" ./BoxTextLib.sh 
 █▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
