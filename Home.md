@@ -14,5 +14,7 @@ Below, some examples of the current supported styles.
 
 # Useful Pages
 * [https://github.com/Megaf/BoxTextLib.sh/wiki](Documentation Home)
+
 * [https://github.com/Megaf/BoxTextLib.sh/wiki/Styles](Style names and examples)
+
 * [https://github.com/Megaf/BoxTextLib.sh/wiki/Usage](How to add the lib to your project and use it)
