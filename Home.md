@@ -1,10 +1,10 @@
-# BoxTextLib.sh
+# boxsay-lib
 
-Welcome to BoxTextLib.sh wiki!
+Welcome to boxsay-lib wiki!
 
-# About BoxTextLib.sh
+# About boxsay-lib
 
-BoxTextLib.sh is a library to help developers make text output from their shell scripts a little more interesting and to make the text output to stand out among other text noise.
+boxsay-lib is a library to help developers make text output from their shell scripts a little more interesting and to make the text output to stand out among other text noise.
 
 # Examples
 
@@ -14,10 +14,10 @@ Below, some examples of the current supported styles.
 
 # Useful Pages
 ### Wiki/Docs Home
-https://github.com/Megaf/BoxTextLib.sh/wiki
+https://github.com/Megaf/boxsay-lib/wiki
 
 ### Style names and examples
-https://github.com/Megaf/BoxTextLib.sh/wiki/Styles
+https://github.com/Megaf/boxsay-lib/wiki/Styles
 
 ### How to add the lib to your project and use it
-https://github.com/Megaf/BoxTextLib.sh/wiki/Usage
+https://github.com/Megaf/boxsay-lib/wiki/Usage
