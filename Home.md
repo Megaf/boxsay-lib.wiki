@@ -6,12 +6,6 @@ Welcome to boxsay-lib wiki!
 
 boxsay-lib is a library to help developers make text output from their shell scripts a little more interesting and to make the text output to stand out among other text noise.
 
-# Examples
-
-Below, some examples of the current supported styles.
-
-![image](https://user-images.githubusercontent.com/6201512/161446481-d135d273-192a-4caf-9a8f-936dde91c63d.png)
-
 # Useful Pages
 ### Wiki/Docs Home
 https://github.com/Megaf/boxsay-lib/wiki
