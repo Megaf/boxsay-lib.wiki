@@ -48,7 +48,6 @@ $ style="boxverticaldoublehorizontalsingle" message="This is boxsay-lib" ./boxsa
 ```
 
 ### 5. `boxsingleline`
-![image](https://user-images.githubusercontent.com/6201512/161445808-07ee95a2-ba68-465a-b452-38ce97df421c.png)
 
 ```
 $ style="boxsingleline" message="This is boxsay-lib" ./boxsay
@@ -58,7 +57,6 @@ $ style="boxsingleline" message="This is boxsay-lib" ./boxsay
 ```
 
 ### 5. `boxsolid`
-![image](https://user-images.githubusercontent.com/6201512/161445821-94f53710-88d6-4c30-baf8-d602dc3e95dc.png)
 
 ```
 $ style="boxsolid" message="This is boxsay-lib" ./boxsay
